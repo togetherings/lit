@@ -1,5 +1,7 @@
 # LIT: Lessons In Typing
 
+**[Play it](https://togetherings.github.io/lit/)** · [Download it for your school](https://github.com/togetherings/lit/releases/latest)
+
 A touch-typing tutor for the [Kolibri](https://learningequality.org/kolibri/) offline learning platform, in several
 languages and keyboard layouts. Each lesson is an HTML5 app packaged as **one zip** (`index.html` at its root) that
 you upload to a channel in Kolibri Studio as an HTML5 app. It is a Scored Game made with

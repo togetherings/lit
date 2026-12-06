@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 node_modules/
 site/
+bundles/
+_site/
+screenshots/
+kolibri-screenshots/
+games-page-screenshots/
+.DS_Store

@@ -38,6 +38,12 @@ with EduGame Kit.
 - **`lit-standalone-...zip`** is the new name of the offline copy (`lit-all-lessons-...zip`): every lesson with the
   menu, to use without Kolibri or the internet.
 - EduGame Kit 0.3.12.
+- **Checks on EduGame Kit 0.4.0:** they run once per pull request (not twice), a newer push stops the older run, a
+  pull request that changes only documents skips the slow checks, one that changes only some lessons plays those in
+  Kolibri, and lesson 1 is also played on the Kolibri Games games page. The browser test waits for the kit's test
+  page to settle. The keyboard picture's headings are in sentence case ("Left hand", "Right hand"), `lang/en.json`
+  notes the writing style (`_style`) and names that keep their capitals (`_names`: Review), the README starts with
+  links to play and download LIT, and `CLAUDE.md` has the rules for working on it.
 
 ## 0.25.0
 

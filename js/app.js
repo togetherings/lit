@@ -540,7 +540,7 @@
 
     // 3. The new keys and the hands, side by side: new left-hand keys on the left, the hands (350px wide) in
     //    the middle, new right-hand keys on the right. A key is listed once for EACH finger that can press it,
-    //    so the space bar appears under both "Left Hand" (left thumb) and "Right Hand" (right thumb).
+    //    so the space bar appears under both "Left hand" (left thumb) and "Right hand" (right thumb).
     //    lesson.hideHand ("left" / "right") leaves out that hand, its fingertips, highlights and key column.
     var hide = String(lesson.hideHand || "").toLowerCase();
     if (hide !== "left" && hide !== "right") { hide = ""; }
