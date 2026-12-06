@@ -1,0 +1,58 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 1 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g01",
+  "title": "Lesson 1: Home keys S T H A",
+  "knownKeys": [],
+  "newKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space"
+  ],
+  "advice": [
+    "Rest your fingers on the home row: your left hand on [N] [R] [T] [S] and your right hand on [H] [A] [E] [I].",
+    "This lesson uses the index and middle fingers: [S] and [T] with the left hand, [H] and [A] with the right. Feel for the small bumps on [S] and [H]: they let you find the home row without looking.",
+    "Press the space bar with either thumb after every word."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "that shah has a stash",
+        "that stash has hash at that sash",
+        "a shah hast that hash",
+        "stash that hat as ash",
+        "that stat has a stash",
+        "a sash that has stats",
+        "that shah hath a hat that has ash",
+        "stats that hash has at that stash",
+        "a shah sat at that stash",
+        "that hat has that ash stash",
+        "that hash has stats at that hat",
+        "tat that hat that shah has",
+        "a shah hath that stash at that hat",
+        "that shah sat at a stash that has hats",
+        "ash that has sat at that shah hat"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 8 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g08",
+  "title": "Lesson 8: B and comma",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "g",
+    "p",
+    "l",
+    "u",
+    "v",
+    "j"
+  ],
+  "newKeys": [
+    "b",
+    ","
+  ],
+  "advice": [
+    "[B] is just above [N]. Reach up with your left little finger, press [B], and bring it straight back to [N].",
+    "[,] is just above [I]. Reach up with your right little finger, press [,], and bring it straight back to [I].",
+    "Type a space after each comma, as you would when writing."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the bright bird, the bear, and the bull",
+        "a brave boy burst the big bubble",
+        "the barber, the butcher, and the builder",
+        "this bitter bread is dipped in butter",
+        "the bridge, the barn, and the bell",
+        "a bold buyer bought the blue boat",
+        "the bishop blessed the noble bride",
+        "her brother, the butler, brought bread",
+        "the busy bee sat by the blue bush",
+        "a strong blast bent the birch branch",
+        "the bunny, the badger, and the bat",
+        "this bag holds berries, beans, and bran",
+        "the bard sang about the brave bishop",
+        "a burning barrel scorched the bench",
+        "the beach, the bay, and the boats",
+        "his bright button begged the bus",
+        "the blind beggar sat beside the bed",
+        "the bugle blared, and the band began",
+        "a blushing bride ate the boiled bean",
+        "the bison, the boar, and the bull",
+        "this broad birch bench is built to last",
+        "the brass bell rang by the bridge",
+        "a bundle and burlap bags are behind the barn",
+        "the butler brought the broth, bread, and beer",
+        "those bright buds open in the garden",
+        "the bridge is closed, but the boat is ready",
+        "a brave bull battled the big boar",
+        "the biscuit tin is beside the bed",
+        "the brothers, sisters, and cousins gathered",
+        "the bay air brings a bitter chill"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

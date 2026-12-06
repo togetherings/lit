@@ -1,0 +1,218 @@
+{
+  "_notes": {
+    "about": "Gallium (Colstag), on a split keyboard with keys in straight columns. Only the Gallium lessons (lessons/g01 ...) use it. Letters from github.com/GalileoBlues/Gallium (Kanata/Gallium.cfg); the other keys are where a US keyboard has them, one key wide.",
+    "keyboardSplit": "How many keys of each row are on the left half, and the gap between the halves (in key widths).",
+    "keyboardOptions": "columnar: draw every row as listed (no key moves up beside Enter, as on a US keyboard)."
+  },
+  "keyboardRows": [
+    [
+      "`",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "0",
+      "-",
+      "=",
+      "Backspace"
+    ],
+    [
+      "Tab",
+      "b",
+      "l",
+      "d",
+      "c",
+      "v",
+      "j",
+      "y",
+      "o",
+      "u",
+      ",",
+      "[",
+      "]",
+      "\\"
+    ],
+    [
+      "Caps",
+      "n",
+      "r",
+      "t",
+      "s",
+      "g",
+      "p",
+      "h",
+      "a",
+      "e",
+      "i",
+      "/",
+      "Enter"
+    ],
+    [
+      "ShiftL",
+      "x",
+      "q",
+      "m",
+      "w",
+      "z",
+      "k",
+      "f",
+      "'",
+      ";",
+      ".",
+      "ShiftR"
+    ],
+    [
+      " "
+    ]
+  ],
+  "keyboardOptions": {
+    "isoEnter": false,
+    "altGr": false,
+    "columnar": true
+  },
+  "keyboardSplit": {
+    "after": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "gap": 1
+  },
+  "keyboardIndent": [
+    0,
+    0,
+    0,
+    0,
+    4
+  ],
+  "keyBumps": [
+    "s",
+    "h"
+  ],
+  "specialKeys": {
+    "Tab": {
+      "label": "Tab",
+      "finger": "lp",
+      "width": 1,
+      "char": "⇥"
+    },
+    "Caps": {
+      "label": "Caps",
+      "finger": "lp",
+      "width": 1,
+      "caps": true
+    },
+    "Enter": {
+      "label": "Enter",
+      "finger": "rp",
+      "width": 2,
+      "char": "↵"
+    },
+    "Backspace": {
+      "label": "←",
+      "finger": "rp",
+      "width": 1
+    },
+    "ShiftL": {
+      "label": "Shift",
+      "finger": "lp",
+      "width": 1,
+      "shift": true
+    },
+    "ShiftR": {
+      "label": "Shift",
+      "finger": "rp",
+      "width": 3,
+      "shift": true
+    },
+    "Alt": {
+      "label": "Alt",
+      "finger": "lt",
+      "width": 1.25
+    },
+    "AltGr": {
+      "label": "AltGr",
+      "finger": "rt",
+      "width": 1.25,
+      "altgr": true
+    }
+  },
+  "keyWidths": {
+    " ": 5
+  },
+  "keyAliases": {
+    "space": " ",
+    "shift": [
+      "ShiftL",
+      "ShiftR"
+    ],
+    "capslock": "Caps",
+    "caps lock": "Caps",
+    "return": "Enter",
+    "lshift": "ShiftL",
+    "rshift": "ShiftR",
+    "leftshift": "ShiftL",
+    "rightshift": "ShiftR",
+    "alt gr": "AltGr",
+    "altgraph": "AltGr",
+    "alt graph": "AltGr"
+  },
+  "altGrMap": {},
+  "altGrShiftMap": {},
+  "shiftMap": {
+    "0": ")",
+    "1": "!",
+    "2": "@",
+    "3": "#",
+    "4": "$",
+    "5": "%",
+    "6": "^",
+    "7": "&",
+    "8": "*",
+    "9": "(",
+    "`": "~",
+    "-": "_",
+    "=": "+",
+    "[": "{",
+    "]": "}",
+    "\\": "|",
+    ";": ":",
+    "'": "\"",
+    ",": "<",
+    ".": ">",
+    "/": "?"
+  },
+  "keyLabels": {
+    " ": "Space bar"
+  },
+  "fingerKeys": {
+    "lp": "bnx1`",
+    "lr": "lrq2",
+    "lm": "dtm3",
+    "li": "cswvgz45",
+    "ri": "jpkyhf67",
+    "rm": "oa'8",
+    "rr": "ue;9",
+    "rp": ",i.0-=[]\\/",
+    "lt": " ",
+    "rt": " "
+  },
+  "fingerHands": {
+    "lp": "left",
+    "lr": "left",
+    "lm": "left",
+    "li": "left",
+    "lt": "left",
+    "ri": "right",
+    "rm": "right",
+    "rr": "right",
+    "rp": "right",
+    "rt": "right"
+  }
+}

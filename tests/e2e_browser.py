@@ -7,7 +7,7 @@ language: Page 1 -> 2 -> 3, types every sentence, and checks that
   * the language changes in the kit's Options panel, with the lesson's own edition and keyboard
   * nothing is wider than a phone (390 px), and the browser shows no errors or warnings
 
-Then the website (edugame pages, with menu.html) and its offline copy: the menu in the visitor's language, a passed
+Then the website (edugame pages, with menu.html) and its standalone copy: the menu in the visitor's language, a passed
 lesson's result on the menu, Next lesson, the header's Lessons link, and Options going to the other language's page.
 
     python -m tests.e2e_browser [--screenshots DIR]
@@ -186,7 +186,7 @@ def play(page, game, lesson, slips=False):
 def languages(package):
     """The languages a lesson is written in: its package's "languages", or all the game's."""
     pkg = next(p for p in GAME.packages() if p["id"] == package)
-    return pkg.get("languages") or GAME.languages
+    return GAME.package_languages(pkg)
 
 
 def intro(ed):
@@ -295,7 +295,7 @@ def serve_folder(folder):
 
 
 def check_site(browser, shots):
-    """The website: lessons at /<language>/lesson-NN/, the menu at /<language>/, and the offline copy."""
+    """The website: lessons at /<language>/lesson-NN/, the menu at /<language>/, and the standalone copy."""
     import shutil
     import tempfile
     import zipfile
@@ -315,11 +315,11 @@ def check_site(browser, shots):
         page.wait_for_url("**/lit/en/")
         lessons = page.locator("button.lesson")
         lessons.first.wait_for()
-        assert lessons.count() == len(GAME.packages()), lessons.count()
+        assert lessons.count() == len([p for p in GAME.packages() if "en" in languages(p["id"])]), lessons.count()
         assert page.locator("button.lesson.next").get_attribute("data-lesson") == "lesson-01"
         assert page.locator("#moreNote").is_hidden()
         assert page.locator("#menuGet a").first.get_attribute("href").endswith("/lit/releases/latest")
-        assert "lit-all-lessons-" in page.locator("#menuGet").inner_text()
+        assert "lit-standalone-" in page.locator("#menuGet").inner_text()
         assert "Kolibri" in page.locator("#menuGet").inner_text()
         lessons.first.click()
         page.wait_for_url("**/lit/en/lesson-01/")
@@ -348,16 +348,25 @@ def check_site(browser, shots):
         page.wait_for_url("**/lit/fr/")
         page.locator("button.lesson").first.wait_for()
         assert page.locator("button.lesson").count() == 1 and page.locator("#moreNote").is_visible()
+        assert "Gallium" not in page.locator("#moreNote").inner_text()     # its own lessons: never suggested
         assert page.title() == GAME.text("title", "fr")
         if shots:
             page.screenshot(path=os.path.join(shots, "site-menu-fr.png"), full_page=True)
+        page.goto(base + "lit/en-gallium/")                          # Gallium: its own lessons, numbered from 1
+        page.locator("button.lesson").first.wait_for()
+        gallium = [p for p in GAME.packages() if languages(p["id"]) == ["en-gallium"]]
+        assert page.locator("button.lesson").count() == len(gallium) and page.locator("#moreNote").is_hidden()
+        assert page.locator("button.lesson .num").first.inner_text() == "1"
+        page.locator("button.lesson").first.click()
+        page.wait_for_url("**/lit/en-gallium/gallium-01/")
+        page.locator("#startBtn").wait_for()                         # no Page 1: it starts at the new keys
         page.goto(base + "lit/play/lesson-02/?lang=en")              # an old address
         page.wait_for_url("**/lit/en/lesson-02/")
         context.close()
 
-        # The offline copy, opened from a folder
-        folder = os.path.join(work, "offline")
-        zipfile.ZipFile(pages.offline_zip(GAME, work)).extractall(folder)
+        # The standalone copy, opened from a folder
+        folder = os.path.join(work, "standalone")
+        zipfile.ZipFile(pages.standalone_zip(GAME, work)).extractall(folder)
         context = browser.new_context(locale="es-MX", viewport={"width": 1000, "height": 800})
         page = context.new_page()
         page.on("pageerror", lambda e: problems.append(str(e)))
@@ -375,7 +384,7 @@ def check_site(browser, shots):
     finally:
         server.shutdown()
         shutil.rmtree(work, ignore_errors=True)
-    print("website and offline copy: OK")
+    print("website and standalone copy: OK")
 
 
 def main():

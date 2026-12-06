@@ -1,0 +1,88 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 7 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g07",
+  "title": "Lesson 7: V and J",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "g",
+    "p",
+    "l",
+    "u"
+  ],
+  "newKeys": [
+    "v",
+    "j"
+  ],
+  "advice": [
+    "[V] is up and to the right of [S]. Reach with your left index finger, press [V], and come back to [S].",
+    "[J] is up and to the left of [H]. Reach with your right index finger, press [J], and come back to [H].",
+    "Keep your other fingers on the home row while the index finger reaches."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the jovial priest served the dinner",
+        "this vast jungle is very ghostly",
+        "the driver stopped near the volcano",
+        "a clever jester joined the parade",
+        "the vet saved the injured parrot",
+        "seven doves landed on the olive tree",
+        "the judge heard the distant thunder",
+        "that jagged ridge juts over the river",
+        "the vigorous dancer leaped the gate",
+        "this juicy peach is very sour",
+        "the voyage started in the cold night",
+        "a vivid sunset covers the hills",
+        "the jury voted on the strange verdict",
+        "those jolly sailors stood in the sun",
+        "the veteran leader inspected the vessel",
+        "a jolly shepherd guided the sheep",
+        "this vintage engine runs very cleanly",
+        "the sergeant jotted the grand plan",
+        "seven jets crossed the sunlit valley",
+        "the vendor sold the pretty cherries",
+        "the pilot jogged past the ditch",
+        "an active volcano erupts in the island",
+        "the jasper stone is cold and heavy",
+        "the servant poured the rich gravy",
+        "those jungle trails lead to the shrine",
+        "the diver spotted the large oyster",
+        "a vain jailer hid the stolen cheese",
+        "the valley is lush and very green",
+        "the juniors pushed the loaded cart",
+        "that evening the saint joined the choir"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

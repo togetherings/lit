@@ -1,0 +1,86 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 6 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g06",
+  "title": "Lesson 6: L and U",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "g",
+    "p"
+  ],
+  "newKeys": [
+    "l",
+    "u"
+  ],
+  "advice": [
+    "[L] is just above [R]. Reach up with your left ring finger, press [L], and bring it straight back to [R].",
+    "[U] is just above [E]. Reach up with your right ring finger, press [U], and bring it straight back to [E].",
+    "Keep your index fingers on the bumps of [S] and [H] while your ring fingers reach."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the old gull stood in the sun",
+        "this ugly pony pulled the plough",
+        "the ghost laughed at the soup",
+        "a cloudy night closed in on the hill",
+        "the loud thunder rattled the castle",
+        "our local church holds the precious relic",
+        "the sculptor shaped the pure gold",
+        "those loud seals splash in the pool",
+        "the pupil studied the planet and the sun",
+        "a gentle current runs along the sandy shore",
+        "the lunar eclipse lit the northern lands",
+        "this riddle is truly tough",
+        "the culprit hung the long rope",
+        "a hungry puppy chased the pigeon",
+        "the plasterer sealed the dripping gutter",
+        "those tulips sprout along the trail",
+        "the pulse in his chest is steady",
+        "the captain pulled the rusty anchor",
+        "the little thrush sings in the old tree",
+        "a sturdy ladder leans on the pillar",
+        "the shuttle sat on the launch pad",
+        "this pretty garden has pleasant sunlight",
+        "the sultan told a silly tale",
+        "the hilly path is long and rough",
+        "the student polished the golden trophy",
+        "the gutter is clogged in the rain",
+        "this thunder is louder than the rain",
+        "the guard closed the huge gate",
+        "the snail crept under the planter",
+        "the tall giant slipped on the loose sand"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

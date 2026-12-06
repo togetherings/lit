@@ -226,6 +226,7 @@
   //   { token, width }   a key (width in normal-key widths; leave it out to use the key's own width)
   //   { spacer }         an invisible gap (under an L-shaped Enter)
   //   { token: "Enter", iso: true }   the L-shaped ISO Enter
+  //   { spacer, split: true }   the gap between the halves of a split keyboard (keyboardSplit)
   // EXTRA KEYS: a special key that has a shortWidth (ShiftL, ShiftR, Backspace) has an "extra key" slot beside
   // it in keyboardRows - after ShiftL, before ShiftR and before Backspace. If the slot is "" nothing is drawn;
   // if it holds a character, that key is drawn and the special key switches to its shortWidth.
@@ -252,9 +253,10 @@
 
     // The home row (the one holding Enter) and the row above it. The key just before Enter is the one that an
     // ANSI keyboard has at the end of the row above: "\\" on a US keyboard, "#" on a UK one.
+    // (Not on a columnar keyboard, keyboardOptions.columnar: there every row is drawn as listed.)
     var home = -1;
     rows.forEach(function (r, i) { if (r.some(function (k) { return k.token === "Enter"; })) { home = i; } });
-    if (home > 0) {
+    if (home > 0 && !o.columnar) {
       var row = rows[home], above = rows[home - 1];
       var en = row.map(function (k) { return k.token; }).indexOf("Enter");
       var bs = en - 1;
@@ -271,6 +273,16 @@
     }
     // How far each row is moved to the right (key widths): from keyboardIndent in the language file
     rows.forEach(function (r, i) { r.indent = (lang.keyboardIndent && lang.keyboardIndent[i]) || 0; });
+
+    // A split keyboard (keyboardSplit in the keyboard file): a gap after the first "after[i]" keys of row i,
+    // "gap" key widths wide. {"after": [6, 6, 6, 6], "gap": 1}: six keys on the left half of each of the first four rows.
+    var split = lang.keyboardSplit;
+    if (split && split.after) {
+      rows.forEach(function (r, i) {
+        var n = split.after[i] || 0;
+        if (n > 0 && n < r.length) { r.splice(n, 0, { spacer: split.gap || 1, split: true }); }
+      });
+    }
 
     // AltGr mode: a plain Alt key to the left of the space bar and an AltGr key to its right.
     // The row moves left by the width of Alt so the space bar stays where it was.
@@ -867,7 +879,7 @@
     var pic = sideImage(passed ? "passed" : "failed", "result");
     if (pic) { var space = make("div", "result-pic"); space.appendChild(pic); layout.appendChild(space); }
     box.appendChild(layout);
-    // On the website (and the offline copy), a passed lesson leads on to the next one
+    // On the website (and the standalone copy), a passed lesson leads on to the next one
     var site = EduGame.site && EduGame.site();
     var next = passed && site && site.next;
     el("nextLessonBtn").hidden = !next;

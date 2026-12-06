@@ -3,7 +3,8 @@
   "type": "scored",
   "id": "org.togetherings.lit",
   "version": "0.26.0",
-  "languages": ["en", "en-GB", "fr", "es-la"],
+  "languages": ["en", "en-GB", "fr", "es-la", "en-gallium"],
+  "separate_languages": ["en-gallium"],
   "color": "#1c3557",
   "options": { "theme": "auto" },
   "content": ["keyboards", "lessons"],
@@ -24,12 +25,14 @@
                  "en-09": "board.en_09", "en-10": "board.en_10", "en-11": "board.en_11", "en-12": "board.en_12",
                  "en-13": "board.en_13", "en-14": "board.en_14",
                  "en-15": "board.en_15", "en-16": "board.en_16",
-                 "en-r1": "board.en_r1", "en-r2": "board.en_r2", "en-r3": "board.en_r3", "en-r4": "board.en_r4" },
+                 "en-r1": "board.en_r1", "en-r2": "board.en_r2", "en-r3": "board.en_r3", "en-r4": "board.en_r4",
+                 "en-g01": "board.en_g01", "en-g02": "board.en_g02", "en-g03": "board.en_g03", "en-g04": "board.en_g04",
+                 "en-g05": "board.en_g05", "en-g06": "board.en_g06", "en-g07": "board.en_g07", "en-g08": "board.en_g08" },
       "total": { "label": "score.all_lessons", "count_label": "score.lessons_passed" }
     }
   },
   "package_files": ["lessons/*"],
-  "pages": { "menu": { "page": "menu.html", "files": ["js/menu.js"], "offline": "all-lessons" } },
+  "pages": { "menu": { "page": "menu.html", "files": ["js/menu.js"] } },
   "packages": [
     {
       "id": "lesson-01",
@@ -189,6 +192,70 @@
       "languages": ["en", "en-GB"],
       "files": ["lessons/r4/*"],
       "config": { "lesson": "r4", "review": 4, "settings": { "thresholds": { "accuracy": 90, "wpm": 12 }, "showKeyboard": false } }
+    },
+    {
+      "id": "gallium-01",
+      "title": "package.gallium_01",
+      "description": "package.gallium_01_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g01/*"],
+      "config": { "lesson": "g01", "settings": {} }
+    },
+    {
+      "id": "gallium-02",
+      "title": "package.gallium_02",
+      "description": "package.gallium_02_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g02/*"],
+      "config": { "lesson": "g02", "settings": {} }
+    },
+    {
+      "id": "gallium-03",
+      "title": "package.gallium_03",
+      "description": "package.gallium_03_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g03/*"],
+      "config": { "lesson": "g03", "settings": {} }
+    },
+    {
+      "id": "gallium-04",
+      "title": "package.gallium_04",
+      "description": "package.gallium_04_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g04/*"],
+      "config": { "lesson": "g04", "settings": {} }
+    },
+    {
+      "id": "gallium-05",
+      "title": "package.gallium_05",
+      "description": "package.gallium_05_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g05/*"],
+      "config": { "lesson": "g05", "settings": {} }
+    },
+    {
+      "id": "gallium-06",
+      "title": "package.gallium_06",
+      "description": "package.gallium_06_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g06/*"],
+      "config": { "lesson": "g06", "settings": { "thresholds": { "accuracy": 90, "wpm": 10 } } }
+    },
+    {
+      "id": "gallium-07",
+      "title": "package.gallium_07",
+      "description": "package.gallium_07_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g07/*"],
+      "config": { "lesson": "g07", "settings": { "thresholds": { "accuracy": 90, "wpm": 10 } } }
+    },
+    {
+      "id": "gallium-08",
+      "title": "package.gallium_08",
+      "description": "package.gallium_08_about",
+      "languages": ["en-gallium"],
+      "files": ["lessons/g08/*"],
+      "config": { "lesson": "g08", "settings": { "thresholds": { "accuracy": 90, "wpm": 10 } } }
     }
   ],
   "authors": ["Togetherings"],

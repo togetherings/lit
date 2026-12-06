@@ -1,0 +1,67 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 2 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g02",
+  "title": "Lesson 2: Home keys N R E I",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space"
+  ],
+  "newKeys": [
+    "n",
+    "r",
+    "e",
+    "i"
+  ],
+  "advice": [
+    "Now the ring and little fingers: [N] and [R] with the left hand (the little finger on [N]), [E] and [I] with the right (the little finger on [I]).",
+    "Keep every finger on its home key, and move only the one that types."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the nine ants hit the stern",
+        "this thin shirt has nine stains",
+        "the earnest thinner sat there",
+        "there are ten rain stains in the hat",
+        "their train retains thin ash",
+        "the shrine is near the inn",
+        "this inner tin has three rare ants",
+        "that thirst is here in this heat",
+        "her sister has nine shirts",
+        "these interns shine in the stern air",
+        "the hen ate nine thin rats",
+        "the hearth is near this stair",
+        "she hates this strain in the ether",
+        "he rinses the stains in the shirt then",
+        "the three terns sat in the nest",
+        "ants entertain the entire nest",
+        "the hater hits the thin heir",
+        "a siren stirs the inner ear",
+        "the nets that raise the sheet",
+        "this earth is rather thin there"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}
