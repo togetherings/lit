@@ -1,0 +1,97 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 11 (English, Gallium keyboard: keyboards/en-gallium.json). No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g11",
+  "title": "Lesson 11: Left hand down: M, Q and X",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "g",
+    "p",
+    "l",
+    "u",
+    "v",
+    "j",
+    "b",
+    ",",
+    "w",
+    "f",
+    "z",
+    "k",
+    "space"
+  ],
+  "newKeys": [
+    "m",
+    "q",
+    "x"
+  ],
+  "advice": [
+    "[M] is just below [T]: left middle finger. [Q] is just below [R]: left ring finger. [X] is just below [N]: left little finger.",
+    "Curl the finger down, press the key, and bring it straight back to the home row.",
+    "[Q] is almost always followed by [U]: practise \"qu\" until it feels like one movement."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "my mother mixed the flour and milk",
+        "the queen made a quick visit",
+        "the fox jumped over the fence",
+        "mariama sang a quiet song",
+        "six men lifted the heavy box",
+        "the music filled the market",
+        "we must not miss the next bus",
+        "the quilt kept me warm at night",
+        "a small mouse ran from the cat",
+        "the taxi stopped at the mosque",
+        "the maths exam was quite hard",
+        "he fixed the broken lamp",
+        "the squirrel ran up the mango tree",
+        "we mopped the floor after lunch",
+        "the extra money went to the school",
+        "the mango is ripe and sweet",
+        "she asked a question in class",
+        "the axe is sharp, so be careful",
+        "the climb up the mountain was steep",
+        "the market sells fresh fish",
+        "we queued for the morning ferry",
+        "mix the flour with some water",
+        "the farmer milked the cow at dawn",
+        "the boxer won the match",
+        "my friend sent me a text message",
+        "the moon was bright and full",
+        "the team made an extra effort",
+        "the quiet man smiled at me",
+        "the mixed fruit was quite sweet",
+        "the mosquito net kept us safe"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

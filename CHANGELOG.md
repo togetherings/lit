@@ -26,10 +26,13 @@ with EduGame Kit.
 - **"Use LIT in your school"**: the menu's download link is now its own section under the lessons, like the old front
   page: the latest release, Kolibri, Moodle and RACHEL, the standalone zip (by its file name), and LIT's code.
   It comes from EduGame Kit 0.3.7 (`data-eg="get"`), with LIT's own wording.
-- **Gallium**: English lessons 1 to 8 for the [Gallium](https://github.com/GalileoBlues/Gallium) layout, as their own
-  keyboard (`en-gallium`) with its own lessons, bundle (`lit-en-gallium-...zip`) and menu on the website. The other
-  lessons aren't offered on it. The keys are taught in the same places as the US lessons: S T H A, N R E I, D O, C Y,
-  G P, L U, V J, then B and the comma, with 15 to 30 sentences each. There is no Page 1, and the keyboard is drawn
+- **Gallium**: English lessons 1 to 12 and reviews #1 to #3 for the [Gallium](https://github.com/GalileoBlues/Gallium)
+  layout, as their own keyboard (`en-gallium`) with its own lessons, bundle (`lit-en-gallium-...zip`) and menu on the
+  website. The other lessons aren't offered on it. The keys are taught in the same places as the US lessons: S T H A,
+  N R E I, D O, C Y, G P, L U, V J, B and the comma, W F, Z K, M Q X, then the period (with ' and ;), with 15 to 30
+  sentences each; the reviews come after lessons 4, 8 and 12, as in the US lessons (10, 12 and 15 words a minute,
+  keyboard hidden). Gallium's period is under the right little finger (the US keyboard's /), so lesson 12 teaches it
+  with the rest of the bottom row. There is no Page 1, and the keyboard is drawn
   split, with the keys in straight columns (new keyboard options `columnar` and `keyboardSplit`). It isn't in
   `lit-all-languages-...zip` (`separate_languages`).
 - **`lit-standalone-...zip`** is the new name of the offline copy (`lit-all-lessons-...zip`): every lesson with the

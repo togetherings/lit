@@ -1,0 +1,94 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 10 (English, Gallium keyboard: keyboards/en-gallium.json). No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g10",
+  "title": "Lesson 10: Reaching down and in: Z and K",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "g",
+    "p",
+    "l",
+    "u",
+    "v",
+    "j",
+    "b",
+    ",",
+    "w",
+    "f",
+    "space"
+  ],
+  "newKeys": [
+    "z",
+    "k"
+  ],
+  "advice": [
+    "[Z] is down and to the right of [S]. Reach with your left index finger, press [Z], and come back to [S].",
+    "[K] is down and to the left of [H]. Reach with your right index finger, press [K], and come back to [H].",
+    "These are the longest reaches for the index fingers: keep the other fingers resting on the home row."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the zebra kicked the dust",
+        "a lazy kitten slept by the stove",
+        "the kind cook baked a cake",
+        "the breeze shook the dark trees",
+        "the zoo keeper fed the lions",
+        "kadiatu asked for a cup of tea",
+        "the dozen eggs are in the basket",
+        "the king sat on a gold throne",
+        "we took a long walk in the park",
+        "the bees buzzed near the hive",
+        "the kettle is hot, so take care",
+        "a frozen lake is hard to cross",
+        "the kids looked at the bright stars",
+        "she seized the keys and left",
+        "the black snake hid in the grass",
+        "we kept the jacket in the trunk",
+        "the pizza is too hot to eat",
+        "a brisk breeze blew over the hill",
+        "the cook fried the chicken",
+        "the size of the sack is too big",
+        "the dark clouds look like rain",
+        "the blazing sun baked the earth",
+        "kabba drank a cup of hot cocoa",
+        "the lazy dog dozed in the shade",
+        "the zinc roof leaks when it rains",
+        "we picked ripe fruit at the creek",
+        "the stork walked on the bank",
+        "a fuzzy kitten sat on her knee",
+        "the kiosk is busy at noon",
+        "the jazz band played all night"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

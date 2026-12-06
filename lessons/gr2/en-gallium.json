@@ -1,0 +1,125 @@
+{
+  "_notes": {
+    "about": "Gallium Review #2: lessons 1 to 8, with the keyboard hidden while typing. No Page 1. The id is the review's scoreboard: never change it.",
+    "practise": "The lesson that teaches each key: the results page names it for each key to practise."
+  },
+  "id": "en-gr2",
+  "title": "Review #2: The top row",
+  "review": true,
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "space"
+  ],
+  "newKeys": [
+    "g",
+    "p",
+    "l",
+    "u",
+    "v",
+    "j",
+    "b",
+    ","
+  ],
+  "advice": [
+    "Lessons 5 to 8 added [G] and [P] (index fingers in), [L] and [U] (ring fingers up), [V] and [J] (index fingers up and in), and [B] and [,] (little fingers up).",
+    "Each reach starts and ends on the home row: keep your fingers resting there between keys.",
+    "**The keyboard isn't shown while you type**, so keep your eyes on the screen. If a key keeps going wrong, the results page says which lesson to practise again."
+  ],
+  "practise": {
+    "s": "g01",
+    "t": "g01",
+    "h": "g01",
+    "a": "g01",
+    "n": "g02",
+    "r": "g02",
+    "e": "g02",
+    "i": "g02",
+    "d": "g03",
+    "o": "g03",
+    "c": "g04",
+    "y": "g04",
+    "g": "g05",
+    "p": "g05",
+    "l": "g06",
+    "u": "g06",
+    "v": "g07",
+    "j": "g07",
+    "b": "g08",
+    ",": "g08"
+  },
+  "sentenceLists": [
+    {
+      "name": "G, P, L, U, V, J, B and comma",
+      "count": 5,
+      "sentences": [
+        "the bus stopped by the old bridge",
+        "grapes lay piled on the table",
+        "jeneba played the guitar at the party",
+        "the pupils sang, played, and laughed",
+        "the village has a busy bus depot",
+        "the judge sat by the gate",
+        "a blue jug is on the bench",
+        "the puppy, the goat, and the bull",
+        "the jungle path is long and green",
+        "the pilot landed the plane",
+        "please bring the bag, the jug, and the plate",
+        "the brave pupil stood up",
+        "the clever girl solved the riddle",
+        "the gentle rain helped the plants",
+        "a purple bird sang by the pool",
+        "the bread, the beans, and the soup",
+        "the vendor sold juicy apples",
+        "the jolly pupils played in the yard",
+        "the bulb lit up the hall",
+        "the old bridge is unstable"
+      ]
+    },
+    {
+      "name": "Everything so far",
+      "count": 3,
+      "sentences": [
+        "the children sat in the shade",
+        "the teacher read a story to the class",
+        "the sun rose over the hills",
+        "abu sold oranges at the junction",
+        "the rain poured on the old hut",
+        "the hens ran around the yard",
+        "the bus is late again today",
+        "the nurse helped the old lady",
+        "the baby slept, so the house is silent",
+        "the cattle stood at the river",
+        "the dancers leapt to the beat",
+        "the boat sailed past the island",
+        "the girls played catch on the sand",
+        "the cassava got tall in the garden",
+        "the shop sells bread, rice, and oil",
+        "the lights in the village are bright",
+        "the old lady told a long story",
+        "the dog chased the cat up the tree",
+        "the students passed their tests",
+        "the road to the city is very busy"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

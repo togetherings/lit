@@ -42,7 +42,7 @@
       b.type = "button";
       b.setAttribute("data-lesson", pkg.id);
       var text = make("span", "text");
-      var name = make("span", "name", review ? pkg.title.replace(/^LIT\s+/, "") : (best ? n + ". " : "") + shortTitle(pkg.title));
+      var name = make("span", "name", review ? pkg.title.replace(/^LIT\s+(?:Gallium\s+)?/, "") : (best ? n + ". " : "") + shortTitle(pkg.title));
       text.appendChild(name);
       if (best) {
         passed++;

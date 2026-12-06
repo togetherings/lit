@@ -70,7 +70,7 @@ A *language* is a code: `en` (English, US keyboard), `en-GB` (English, UK keyboa
 `lang/en.json`'s words (`lang/en-GB.json` only names the language). So each lesson is written once per language.
 
 **Gallium** (`en-gallium`, English on the Gallium layout) is a keyboard with lessons of its own: `lessons/g01` to
-`g08` (`en-gallium.json`), packages `gallium-01` ... in `edugame.json`, listed for `en-gallium` only. The other
+`g12` and reviews `gr1` to `gr3` (`en-gallium.json`), packages `gallium-01` ... and `gallium-review-1` ... in `edugame.json`, listed for `en-gallium` only. The other
 lessons leave it out, as `separate_languages` in `edugame.json` (EduGame Kit 0.3.12) says. So it has only its own
 bundle (`lit-en-gallium-...zip`, never in `lit-all-languages`) and its own menu on the website (`/en-gallium/`), and
 the menu never suggests it for the other lessons, or the other way round. Its keyboard (`keyboards/en-gallium.json`) is drawn split, with the keys in straight columns: the

@@ -865,7 +865,7 @@
         line.appendChild(make("kbd", "keycap", keyLabel(k)));
         var from = teaches[k] || teaches[k.toLowerCase()];
         if (!from) { return; }
-        var label = t("practiseLesson", { n: parseInt(from, 10) });
+        var label = t("practiseLesson", { n: parseInt(from.replace(/^\D+/, ""), 10) });     // "03", or "g03" (Gallium)
         var to = site && site.packages.filter(function (p) { return p.config && p.config.lesson === from; })[0];
         var link = to ? make("a", null, label) : make("span", null, label);
         if (to) { link.href = to.url; link.addEventListener("click", function (e) { e.preventDefault(); EduGame.goTo(to.url); }); }
