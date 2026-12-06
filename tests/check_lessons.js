@@ -37,7 +37,9 @@ fs.readdirSync(path.join(root, "lessons")).sort().forEach(function (lesson) {
   if (!pkg) {
     warnings.push("no package in edugame.json has config.lesson \"" + lesson + "\"");
   }
-  const languages = (pkg && pkg.languages) || game.languages;
+  // A lesson without "languages" is in every language but the separate ones (Gallium: lessons of its own)
+  const separate = game.separate_languages || [];
+  const languages = (pkg && pkg.languages) || game.languages.filter(c => separate.indexOf(c) < 0);
   languages.forEach(function (code) {
     const kb = nearest("keyboards", code), les = nearest("lessons/" + lesson, code);
     if (!kb) { warnings.push(code + ": no keyboard"); return; }
@@ -58,6 +60,6 @@ fs.readdirSync(path.join(root, "lessons")).sort().forEach(function (lesson) {
     for (let i = before; i < warnings.length; i++) { warnings[i] = code + ": " + warnings[i]; }
   });
   if (warnings.length) { problems += warnings.length; console.error("Lesson " + lesson + ": " + warnings.length + " problem(s)"); warnings.forEach(w => console.error("  - " + w)); }
-  else { console.log("Lesson " + lesson + ": OK (" + ((pkg && pkg.languages) || game.languages).join(", ") + ")"); }
+  else { console.log("Lesson " + lesson + ": OK (" + languages.join(", ") + ")"); }
 });
 if (problems) { process.exit(1); }

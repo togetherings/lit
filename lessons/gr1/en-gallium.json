@@ -1,0 +1,109 @@
+{
+  "_notes": {
+    "about": "Gallium Review #1: lessons 1 to 4, with the keyboard hidden while typing. No Page 1. The id is the review's scoreboard: never change it.",
+    "practise": "The lesson that teaches each key: the results page names it for each key to practise."
+  },
+  "id": "en-gr1",
+  "title": "Review #1: Home row and first reaches",
+  "review": true,
+  "knownKeys": [
+    "space"
+  ],
+  "newKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y"
+  ],
+  "advice": [
+    "These are the keys from lessons 1 to 4. Rest your fingers on the home row, with your index fingers on the bumps on [S] and [H].",
+    "Reach up for [D], [O], [C] and [Y], then come straight back to the home row.",
+    "**The keyboard isn't shown while you type**, so keep your eyes on the screen. If a key keeps going wrong, the results page says which lesson to practise again."
+  ],
+  "practise": {
+    "s": "g01",
+    "t": "g01",
+    "h": "g01",
+    "a": "g01",
+    "n": "g02",
+    "r": "g02",
+    "e": "g02",
+    "i": "g02",
+    "d": "g03",
+    "o": "g03",
+    "c": "g04",
+    "y": "g04"
+  },
+  "sentenceLists": [
+    {
+      "name": "Home row",
+      "count": 3,
+      "sentences": [
+        "the nine ants sat near the sea",
+        "her sister hates the heat",
+        "this train starts near the inn",
+        "the stern heir is there",
+        "three rats ate the rice",
+        "she sat near the stairs",
+        "that tea is in the tin",
+        "the hen sits in the nest",
+        "a rare star shines there",
+        "the art is in the shrine",
+        "ten interns ate the treats",
+        "these sheets are thin",
+        "the heat strains the trees",
+        "a thin shirt is near the hat",
+        "she ate three tarts",
+        "the ants are in their nest",
+        "the hare ran in the rain",
+        "there is a rash on his shin",
+        "the tense teen sits in the train",
+        "the rain hits the thin tin"
+      ]
+    },
+    {
+      "name": "D, O, C and Y",
+      "count": 5,
+      "sentences": [
+        "the hot cocoa is in the dish",
+        "the city is noisy and dry",
+        "a tiny cat cried at the door",
+        "the doctor dried his hands",
+        "the cat stayed in the dry yard",
+        "today the choir is so noisy",
+        "the torn coat is dirty and stained",
+        "they ordered rice and soda",
+        "the candy is in the toy store",
+        "the actor cried at the end",
+        "a cosy store stands on the coast",
+        "the dentist is ready",
+        "this year is a dry one",
+        "the cords are tied to the door",
+        "the desert is dry and sandy",
+        "the coach is ready to start",
+        "the door is scratched and dry",
+        "the secretary is in the city",
+        "the second train is not ready",
+        "the dancers stayed on the sand"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

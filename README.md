@@ -9,7 +9,8 @@ quickly and works offline.
 
 **[▶ Try LIT in your browser: togetherings.github.io/lit](https://togetherings.github.io/lit/)**: every lesson, in
 each of its languages and keyboards, from a menu. Each lesson has its own address, like
-`togetherings.github.io/lit/en/lesson-03/` (`en-gb` for the UK keyboard, `fr`, `es-la`). Progress is kept in your
+`togetherings.github.io/lit/en/lesson-03/` (`en-gb` for the UK keyboard, `fr`, `es-la`; the Gallium lessons are at
+`en-gallium/gallium-01/` ...). Progress is kept in your
 browser only.
 
 Each lesson walks the learner through: **1.** an introduction (optional: what is touch typing, leaving the home
@@ -28,12 +29,12 @@ for 9-12, 10 for 13, 15 and 16; lesson 14 needs 100% accuracy; reviews #1-#4: 10
 * **Releases** (right-hand side of the repository page): every version has a few **bundles**, each a zip holding one
   zip per lesson (unzip the bundle, then upload each lesson's zip to Kolibri Studio on its own):
   * `lit-en-0.25.0.zip`, `lit-en-GB-0.25.0.zip`, `lit-fr-0.25.0.zip` ...: one language and keyboard, with every lesson
-    written in it (`lit-lesson-01-en-0.25.0.zip` ...);
+    written in it (`lit-lesson-01-en-0.25.0.zip` ...). `lit-en-gallium-...zip` is the Gallium lessons;
   * `lit-all-languages-0.25.0.zip`: each lesson with all its languages (`lit-lesson-01-0.25.0.zip` ...): the learner
-    chooses in *Options*, and gets Kolibri's language until they do.
+    chooses in *Options*, and gets Kolibri's language until they do. (Gallium isn't in it: it has its own lessons.)
 
-  Each bundle's `README.txt` lists its lessons. There is also **`lit-all-lessons-0.25.0.zip`**: every lesson with the
-  menu, to use on its own without Kolibri (unzip it and open `index.html`; it works offline). It isn't for Kolibri or
+  Each bundle's `README.txt` lists its lessons. There is also **`lit-standalone-0.26.0.zip`**: every lesson with the
+  menu, to use on its own without Kolibri or the internet (unzip it and open `index.html`). It isn't for Kolibri or
   other learning systems, since they need one zip per lesson to record each lesson as passed. Every push's zips are also in the Build run's Artifacts (game-zips).
 * **Live site** (GitHub Pages): [togetherings.github.io/lit](https://togetherings.github.io/lit/) - the menu and every
   lesson in each language, to try or share a link. Nothing is reported to a coach there, and progress is kept in the browser only.
@@ -68,6 +69,14 @@ A *language* is a code: `en` (English, US keyboard), `en-GB` (English, UK keyboa
 `en-GB` has its own keyboard, but no lesson file of its own, so it gets the English edition (`lessons/01/en.json`) and
 `lang/en.json`'s words (`lang/en-GB.json` only names the language). So each lesson is written once per language.
 
+**Gallium** (`en-gallium`, English on the Gallium layout) is a keyboard with lessons of its own: `lessons/g01` to
+`g12` and reviews `gr1` to `gr3` (`en-gallium.json`), packages `gallium-01` ... and `gallium-review-1` ... in `edugame.json`, listed for `en-gallium` only. The other
+lessons leave it out, as `separate_languages` in `edugame.json` (EduGame Kit 0.3.12) says. So it has only its own
+bundle (`lit-en-gallium-...zip`, never in `lit-all-languages`) and its own menu on the website (`/en-gallium/`), and
+the menu never suggests it for the other lessons, or the other way round. Its keyboard (`keyboards/en-gallium.json`) is drawn split, with the keys in straight columns: the
+Colstag letters from [Gallium](https://github.com/GalileoBlues/Gallium), and the other keys where a US keyboard has
+them. Its lessons have no Page 1 (Gallium learners can already touch type), so they start at the new keys.
+
 **Every page of a lesson is the lesson's own**, in each edition: Page 1 (`intro`: a title, paragraphs and a picture, for
 anything that doesn't fit on Page 2, like lesson 1's "what is touch typing?" or lesson 3's "leaving the home row";
 leave it out and the lesson starts at the new keys), Page 2 (`title`, `advice`,
@@ -89,7 +98,7 @@ edugame build . -o dist                    each lesson with every language: dist
 edugame build . -o dist --each-language    each lesson, one language at a time: dist/lit-lesson-01-fr-0.23.0.zip
 edugame build . --package lesson-01 --lang en,en-GB
 edugame pages . -o site                    the GitHub Pages site: the menu and every lesson, in each language
-edugame bundle . -o bundles                the release bundles, and the offline copy (lit-all-lessons-...zip)
+edugame bundle . -o bundles                the release bundles, and the standalone copy (lit-standalone-...zip)
 ```
 
 ## Releasing
@@ -97,7 +106,7 @@ edugame bundle . -o bundles                the release bundles, and the offline 
 1. Change `version` in `edugame.json` (for example `0.25.0`), add a line to `CHANGELOG.md`, and merge into `main`.
 2. Publish a release on GitHub's Releases page with the tag `v0.25.0` (it must equal `v` + the version). The workflow
    builds every zip and attaches the bundles to the release (one with every language, one for each language, and the
-   offline copy with the menu).
+   standalone copy with the menu).
 
 ## GitHub Pages (the live site)
 
@@ -119,7 +128,7 @@ that language (or that language's menu, if the lesson isn't written in it yet). 
 *Next lesson*. The menu shows each passed lesson's best result and highlights the first lesson not passed yet. It
 finds results by the lesson's board id, which must be `<language>-NN` (`tests/check_lessons.js` checks). Under the
 lessons, **Use LIT in your school** comes from the kit (`<section data-eg="get">`): the latest release, Kolibri,
-Moodle and RACHEL, the offline copy and LIT's code, with LIT's own wording in `lang/` (`kit.get_title`,
+Moodle and RACHEL, the standalone copy and LIT's code, with LIT's own wording in `lang/` (`kit.get_title`,
 `kit.get_download`, `kit.get_code_link`).
 
 ## Kit updates
@@ -187,8 +196,10 @@ to pick at random each attempt; `0` = unused) and the `sentences`. An attempt ty
 * **New keyboard for a language** (like `en-GB`): add the code to `languages`, `keyboards/<code>.json`, and a
   `lang/<code>.json` with just its `_language` name. It uses its base language's lessons and words until it has its own.
 * Keyboard options: `isoEnter` (L-shaped Enter), `altGr` (an Alt and an AltGr key, plus two more layers on the keys),
-  extra keys beside Left Shift, Right Shift and Backspace (put a character in that slot of `keyboardRows`), and
-  `deadKeys`.
+  extra keys beside Left Shift, Right Shift and Backspace (put a character in that slot of `keyboardRows`),
+  `deadKeys`, `columnar` (every row drawn as listed, with no key moved beside Enter; give each special key its own
+  `width`) and `keyboardSplit` (`{"after": [6, 6, 6, 6], "gap": 1}`: a gap after the first six keys of each of the first
+  four rows, one key wide), as on the Gallium keyboard.
 * **Dead keys**: `deadKeys` lists each dead character and what every following character becomes (`^` then `e` → `ê`).
   A dead key does nothing when pressed; on Page 3 the hint lights the dead key first, then the letter. Teach them by
   listing the dead character (and its shifted form) in `newKeys`; sentences may then contain the finished characters.
@@ -207,7 +218,7 @@ shows scoreboards from it.
 ```
 node tests/check_lessons.js        lesson checks, no browser needed (this also runs in the workflow)
 node tests/engine_test.js          how mistakes, accuracy and speed are counted (this also runs in the workflow)
-python3 -m tests.e2e_browser       plays every lesson in every language in Chromium, then the website and its offline
+python3 -m tests.e2e_browser       plays every lesson in every language in Chromium, then the website and its standalone
                                    copy (needs EduGame Kit and Playwright)
 edugame kolibri-test .             plays every lesson in a throwaway real Kolibri (--packages 1: only lesson 1, as the
                                    workflow does; needs kolibri and Playwright)

@@ -1,0 +1,100 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 12 (English, Gallium keyboard: keyboards/en-gallium.json). No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g12",
+  "title": "Lesson 12: Period, apostrophe and semicolon",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "g",
+    "p",
+    "l",
+    "u",
+    "v",
+    "j",
+    "b",
+    ",",
+    "w",
+    "f",
+    "z",
+    "k",
+    "m",
+    "q",
+    "x",
+    "space"
+  ],
+  "newKeys": [
+    ".",
+    "'",
+    ";"
+  ],
+  "advice": [
+    "[.] is just below [I]. Curl your right little finger down, press [.], and bring it straight back to [I].",
+    "[;] is just below [E] (right ring finger), and ['] is just below [A] (right middle finger).",
+    "Each sentence now ends with a period. Type a space after a period or a semicolon, before the next word."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the sun is hot. we sit in the shade.",
+        "it rained all night.",
+        "the bus is late again.",
+        "we ate rice and fish for lunch.",
+        "the class starts at nine.",
+        "she reads a book every night.",
+        "the goats ran into the yard.",
+        "my brother is a nurse.",
+        "the shop opens early. it closes late.",
+        "the river is wide and deep.",
+        "we sang. we danced. we laughed.",
+        "the teacher wrote on the board.",
+        "the baby is asleep now.",
+        "the road to the farm is long.",
+        "we walked home after school.",
+        "the market was busy today.",
+        "it's hot outside today.",
+        "don't forget your books.",
+        "we're going to the beach.",
+        "aminata's bag is blue.",
+        "the cat's bowl is empty.",
+        "i can't find my pen.",
+        "the rain stopped; the sun came out.",
+        "we were tired; we went to bed.",
+        "the bell rang; the class began.",
+        "the fish was fresh. we ate it all.",
+        "the light went out. it was dark.",
+        "he fixed the roof. it does not leak now.",
+        "the wind blew. the trees shook.",
+        "the kettle boiled. we made tea."
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

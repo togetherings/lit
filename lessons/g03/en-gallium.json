@@ -1,0 +1,75 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 3 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g03",
+  "title": "Lesson 3: D and O",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space",
+    "n",
+    "r",
+    "e",
+    "i"
+  ],
+  "newKeys": [
+    "d",
+    "o"
+  ],
+  "advice": [
+    "[D] is just above [T]. Reach up with your left middle finger, press [D], and bring it straight back to [T].",
+    "[O] is just above [A]. Reach up with your right middle finger, press [O], and bring it straight back to [A].",
+    "Keep your other fingers resting on the home row while one finger reaches."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the host stood in the rain",
+        "another thin donor desired this",
+        "the horse stood near the shed",
+        "this tenor shines in the north",
+        "his sons rode in this train",
+        "those red notes ended there",
+        "the other nation shot a rare dart",
+        "tired horses rest in the shade",
+        "he rode on the iron train",
+        "the host sent the dinner there",
+        "this orator hosts the third dinner",
+        "those thin heroes deter the hoard",
+        "the diner is near the station",
+        "an honest heir rode the train",
+        "that tooth has indeed hardened",
+        "the red tents stand in the sand",
+        "another horn is heard in the north",
+        "those retired hosts dined on toast",
+        "his dear sister sat on the shore",
+        "the oath is stored in this tin",
+        "this hoarse donor ordered the stone",
+        "the tide stirs the sand and stones",
+        "the onion is in the horn",
+        "another thread sheds in the rain",
+        "he adored these dresses in the store"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

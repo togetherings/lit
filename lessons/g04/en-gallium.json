@@ -1,0 +1,77 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 4 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g04",
+  "title": "Lesson 4: C and Y",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o"
+  ],
+  "newKeys": [
+    "c",
+    "y"
+  ],
+  "advice": [
+    "[C] is just above [S]. Reach up with your left index finger, press [C], and bring it straight back to [S].",
+    "[Y] is just above [H]. Reach up with your right index finger, press [Y], and bring it straight back to [H].",
+    "Your other fingers stay resting on the home row."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the city choir stays near the sea",
+        "they cry at the cheery dance",
+        "this chaotic story ends in tears",
+        "the cat sat on the rich yacht",
+        "her niece chose the sandy coast",
+        "each tiny candy is coated in cocoa",
+        "the dynasty crashed in the noisy city",
+        "they store the dry cheese in the shed",
+        "this cheery choir chants on the stairs",
+        "the city race starts at the station",
+        "his chin itches in the icy rain",
+        "the actor decided to carry the cash",
+        "those scary critters hide in the cistern",
+        "the ancient city has a tidy station",
+        "that coyote ran across the dry sand",
+        "the coach cheered the thirsty racers",
+        "this candid story catches the heart",
+        "they stretch the dry cotton thread",
+        "a steady yacht crossed the northern sea",
+        "the teacher noticed the stray candy",
+        "his sister carried the dirty china",
+        "this scenic coast is dear to her",
+        "the cherry tree stood in the yard",
+        "they started the race at the corner",
+        "the horse chased the tiny cat across the street"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

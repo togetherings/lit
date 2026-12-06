@@ -1,5 +1,5 @@
 /*
-  menu.js - the menu of lessons (menu.html), on the website and in the offline copy.
+  menu.js - the menu of lessons (menu.html), on the website and in the standalone copy.
 
   EduGame.site() (the EduGame Kit) lists the lessons in this page's language, each with its title, description,
   address and config (config.lesson: "03"). Each lesson is one button: the whole oval opens it. A passed lesson shows a
@@ -24,9 +24,9 @@
 
   function board(pkg) { return site.language.split("-")[0].toLowerCase() + "-" + pkg.config.lesson; }
 
-  // "LIT 3: Reaching up: E and I" -> "Reaching up: E and I" (the number is in the circle)
+  // "LIT 3: Reaching up: E and I" -> "Reaching up: E and I" (the number is in the circle); "LIT Gallium 3: ..." too
   function shortTitle(title) {
-    var s = title.replace(/^LIT\s*\d+\s*:\s*/, "");
+    var s = title.replace(/^LIT\s+(?:[A-Za-z]+\s+)?\d+\s*:\s*/, "");
     return s.charAt(0).toUpperCase() + s.slice(1);
   }
 
@@ -36,13 +36,13 @@
     var passed = 0, nextShown = false;
     site.packages.forEach(function (pkg) {
       var review = !!pkg.config.review;            // a review: across both columns, under the lessons it covers
-      var n = review ? null : parseInt(pkg.config.lesson, 10);
+      var n = review ? null : parseInt(pkg.config.lesson.replace(/^\D+/, ""), 10);    // "03", or "g03" (Gallium)
       var best = results[board(pkg)];
       var b = make("button", "lesson" + (review ? " review" : ""));
       b.type = "button";
       b.setAttribute("data-lesson", pkg.id);
       var text = make("span", "text");
-      var name = make("span", "name", review ? pkg.title.replace(/^LIT\s+/, "") : (best ? n + ". " : "") + shortTitle(pkg.title));
+      var name = make("span", "name", review ? pkg.title.replace(/^LIT\s+(?:Gallium\s+)?/, "") : (best ? n + ". " : "") + shortTitle(pkg.title));
       text.appendChild(name);
       if (best) {
         passed++;
@@ -71,8 +71,12 @@
     var done = lessons.filter(function (p) { return results[board(p)]; }).length;
     el("menuSummary").textContent = t("menuPassed", { n: done, total: lessons.length });
 
-    // Other languages with more lessons than this one
-    var more = site.languages.filter(function (l) { return l.packages > site.packages.length; });
+    // Other languages with more lessons than this one. A keyboard with lessons of its own (Gallium:
+    // separate_languages in edugame.json) is never suggested for another keyboard's lessons, or the other way round.
+    var mine = site.languages.filter(function (l) { return l.code === site.language; })[0] || {};
+    var more = site.languages.filter(function (l) {
+      return l.packages > site.packages.length && !l.separate && !mine.separate;
+    });
     el("moreNote").hidden = !more.length;
     el("moreNote").textContent = t("menuMore", { names: more.map(function (l) { return l.name; }).join(", ") });
   }

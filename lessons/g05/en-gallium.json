@@ -1,0 +1,84 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 5 (English, Gallium keyboard: keyboards/en-gallium.json). Sentences from the lesson plan \"Gallium keyboard typing practice sentences\". No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g05",
+  "title": "Lesson 5: G and P",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "space",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y"
+  ],
+  "newKeys": [
+    "g",
+    "p"
+  ],
+  "advice": [
+    "[G] is just right of [S]. Reach in with your left index finger, press [G], and bring it back to [S].",
+    "[P] is just left of [H]. Reach in with your right index finger, press [P], and bring it back to [H].",
+    "Only the index finger moves; your hand stays where it is."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the pigeon stands in the rain",
+        "this strong horse is eating hay",
+        "the priest sings in the parish",
+        "a pointer stands near the gate",
+        "the python crept across the sand",
+        "she heard the spring rain drop",
+        "those pirates sang in the night",
+        "the passing train stopped there",
+        "this orange sphere is strange",
+        "the chosen path ended in the garden",
+        "those eight pigs ate the grain",
+        "the stingy agent grasped the paper",
+        "a pretty parrot sits on the hedge",
+        "the engine started in the garage",
+        "this pitch is strong and steady",
+        "the sharp thorn pierced the hand",
+        "a green parrot stands on the path",
+        "the pastor adopted the stray dog",
+        "the strange ghost is hiding there",
+        "the spider spins its thread in the porch",
+        "the aphid ate the spicy ginger",
+        "those pigeons crossed the straight road",
+        "the captain sang a pirate song",
+        "the engineer pointed to the green dragon",
+        "the thing in the pond is spinning",
+        "a spy is hiding in the chapter",
+        "this pattern repeats in the garden",
+        "the pig chose the green pepper",
+        "the dragon grasped the green string",
+        "that grandson stopped the sharp rope"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}

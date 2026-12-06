@@ -1,0 +1,92 @@
+{
+  "_notes": {
+    "about": "Gallium lesson 9 (English, Gallium keyboard: keyboards/en-gallium.json). No Page 1: Gallium learners can already touch type. The id is the lesson's scoreboard: never change it."
+  },
+  "id": "en-g09",
+  "title": "Lesson 9: Reaching down: W and F",
+  "knownKeys": [
+    "s",
+    "t",
+    "h",
+    "a",
+    "n",
+    "r",
+    "e",
+    "i",
+    "d",
+    "o",
+    "c",
+    "y",
+    "g",
+    "p",
+    "l",
+    "u",
+    "v",
+    "j",
+    "b",
+    ",",
+    "space"
+  ],
+  "newKeys": [
+    "w",
+    "f"
+  ],
+  "advice": [
+    "[W] is just below [S]. Curl your left index finger down, press [W], and bring it straight back to [S].",
+    "[F] is just below [H]. Curl your right index finger down, press [F], and bring it straight back to [H].",
+    "Only the finger moves: the rest of your hand stays on the home row."
+  ],
+  "sentenceLists": [
+    {
+      "name": "",
+      "count": 6,
+      "sentences": [
+        "the white flower grew by the wall",
+        "a few friends went to the fair",
+        "we found the wet fish in the net",
+        "she wore a soft wool shawl",
+        "the wind blew the fresh leaves",
+        "few people go out after the flood",
+        "the old fellow threw the straw in the field",
+        "we were afraid of the wild wolf",
+        "foday drew a flag with a white star",
+        "the frog swallowed a fly",
+        "who left the window open",
+        "the fire was bright after the rain",
+        "her new shoes fit well",
+        "the flowers wilt when it is hot",
+        "we waited for the ferry at the wharf",
+        "the waves were far out at sea",
+        "a few owls flew over the forest",
+        "the chief wrote a short letter",
+        "the bread was fresh and soft",
+        "we drew water out of the deep well",
+        "the fat fowl wandered in the yard",
+        "the stew was full of flavour",
+        "we strolled for a while after lunch",
+        "the wise owl sat on the fence",
+        "fatu wove a bright straw fan",
+        "the flag flew over the town",
+        "the dew was wet on the grass",
+        "we offered the guests fresh fruit",
+        "the waiter brought two glasses",
+        "a few wasps flew around the flowers"
+      ]
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    },
+    {
+      "name": "",
+      "count": 0,
+      "sentences": []
+    }
+  ]
+}
