@@ -27,13 +27,13 @@
   "newKeysHeading": "Teclas que aprenderás",
   "leftHeading": "Mano izquierda",
   "rightHeading": "Mano derecha",
-  "capsWarning": "⚠ El bloqueo de mayúsculas está activado",
+  "capsWarning": "⚠ Bloq Mayús está activado",
   "alreadyCompleted": "Ya completaste esta lección. Tu mejor resultado: {acc} % de precisión a {wpm} palabras por minuto. Puedes practicar de nuevo cuando quieras.",
   "timerLabel": "Tiempo",
   "handsRestAlt": "Vista desde arriba de dos manos sobre el teclado: ocho dedos en las teclas de la fila base y los dos pulgares en la barra espaciadora.",
   "handsBackAlt": "Imagen del dorso de ambas manos. Cada dedo tiene el color de sus teclas en el teclado, y los pulgares son grises.",
   "sentenceOf": "Oración {n} de {total}",
-  "strictNotice": "Corrige cada error con la tecla de borrar (←) antes de que aparezca la siguiente oración.",
+  "strictNotice": "Corrige cada error con la tecla Retroceso (←) antes de que aparezca la siguiente oración.",
   "clickToType": "Haz clic aquí y empieza a escribir.",
   "noSentences": "Esta lección no tiene oraciones de práctica.",
   "resultsPassed": "¡Lección completada! Muy bien.",
@@ -88,7 +88,10 @@
   "reviewKeysHeading": "Teclas de este repaso",
   "practiseLesson": "lección {n}",
   "reviewPassed": "¡Repaso completo! Bien hecho.",
-  "kit.get_title": "Usa LIT en tu escuela",
   "kit.get_download": "Descarga LIT desde la {link}. Cada lección es un zip, y el mismo zip funciona en:",
-  "kit.get_code_link": "El código de LIT"
+  "kit.get_code_link": "El código de LIT",
+  "about": [
+    "LIT enseña a escribir sin mirar el teclado, con cada dedo en sus propias teclas. Cada lección enseña algunas teclas nuevas, con imágenes de dónde van los dedos, y luego oraciones que usan solo las teclas aprendidas hasta ahora.",
+    "Completas una lección cuando escribes sus oraciones con suficiente rapidez y precisión. Los repasos, cada cuatro lecciones, vuelven a practicar las teclas con el teclado oculto."
+  ]
 }

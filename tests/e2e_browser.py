@@ -193,27 +193,32 @@ def intro(ed):
     return ed.get("intro") or ed.get("touchTyping")
 
 
+def open_test_page(page, base, code, mode="scorm"):
+    """The kit's test page with a fresh game in language `code` (and `mode`, unless None), once the test page has
+    settled: each of its controls reopens the game, "Delete the save" only after it has closed, so a click straight
+    after could land in a page on its way out (<body data-game="open">, EduGame Kit 0.4.0)."""
+    page.goto(base)
+    page.locator("#game").wait_for()
+    page.locator("#reset").click()
+    if mode:
+        page.select_option("#mode", mode)
+    page.select_option("#lang", code)
+    page.locator("body[data-game=open]").wait_for(state="attached")
+    return page.frame_locator("#game")
+
+
 def check(browser, base, package, lesson, shots):
     for code in languages(package):
         ed = edition(lesson, code)
         page = browser.new_page()
-        page.goto(base)
-        page.locator("#game").wait_for()
-        page.locator("#reset").click()
-        page.select_option("#mode", "scorm")
-        page.select_option("#lang", code)
-        game = page.frame_locator("#game")
+        game = open_test_page(page, base, code)
         first = "#touchNext" if intro(ed) else "#startBtn"
         game.locator(first).wait_for()
         if intro(ed) and intro(ed).get("picture", "hands") == "hands":
             check_hands(game, intro(ed), code)
             if lesson == "01":
                 check_more_reaches(game, code, shots, page)
-                page.goto(base)                                   # start again: the lesson's own picture
-                page.locator("#game").wait_for()
-                page.locator("#reset").click()
-                page.select_option("#mode", "scorm")
-                page.select_option("#lang", code)
+                game = open_test_page(page, base, code)           # start again: the lesson's own picture
                 game.locator(first).wait_for()
         assert game.locator("html").get_attribute("lang") == code, code
         if intro(ed):
@@ -259,10 +264,7 @@ def check_options(browser, base, lesson, shots):
     """The kit's Options panel: the skin tone shows at once, the language brings the other edition and keyboard.
     (For lessons written in French too.)"""
     page = browser.new_page()
-    page.goto(base)
-    page.locator("#reset").click()
-    page.select_option("#lang", "en")
-    game = page.frame_locator("#game")
+    game = open_test_page(page, base, "en", mode=None)
     if intro(edition(lesson, "en")):
         game.locator("#touchNext").click()
     game.locator(".eg-options-button").click()

@@ -1,5 +1,7 @@
 # LIT: Lessons In Typing
 
+**[Play it](https://togetherings.github.io/lit/)** · [Download LIT](https://github.com/togetherings/lit/releases/latest)
+
 A touch-typing tutor for the [Kolibri](https://learningequality.org/kolibri/) offline learning platform, in several
 languages and keyboard layouts. Each lesson is an HTML5 app packaged as **one zip** (`index.html` at its root) that
 you upload to a channel in Kolibri Studio as an HTML5 app. It is a Scored Game made with
@@ -123,13 +125,13 @@ togetherings.github.io/lit/en/lesson-03/     lesson 3, English, US keyboard (en-
 togetherings.github.io/lit/play/lesson-03/   an old address: goes to the new one
 ```
 
-The kit adds a *Lessons* button to each lesson's header, and *Options* changes language by going to the same lesson in
+The kit adds a *Lessons* button to each lesson's header, and Options (⚙) changes language by going to the same lesson in
 that language (or that language's menu, if the lesson isn't written in it yet). A passed lesson's results page has
 *Next lesson*. The menu shows each passed lesson's best result and highlights the first lesson not passed yet. It
 finds results by the lesson's board id, which must be `<language>-NN` (`tests/check_lessons.js` checks). Under the
-lessons, **Use LIT in your school** comes from the kit (`<section data-eg="get">`): the latest release, Kolibri,
-Moodle and RACHEL, the standalone copy and LIT's code, with LIT's own wording in `lang/` (`kit.get_title`,
-`kit.get_download`, `kit.get_code_link`).
+lessons, **Download LIT** comes from the kit (`<section data-eg="get">`): the latest release, Kolibri, Moodle, and
+RACHEL, the standalone copy, and LIT's code, with LIT's own wording in `lang/` (`kit.get_download`,
+`kit.get_code_link`).
 
 ## Kit updates
 
