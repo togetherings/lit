@@ -27,7 +27,7 @@
   "newKeysHeading": "Les touches à apprendre",
   "leftHeading": "Main gauche",
   "rightHeading": "Main droite",
-  "capsWarning": "⚠ Le verrouillage des majuscules est activé",
+  "capsWarning": "⚠ Verr. maj est activé",
   "alreadyCompleted": "Vous avez déjà terminé cette leçon. Votre meilleur résultat : {acc} % de précision à {wpm} mots par minute. Vous pouvez vous entraîner à nouveau quand vous voulez.",
   "timerLabel": "Temps",
   "handsRestAlt": "Vue de dessus de deux mains posées sur le clavier : huit doigts sur les touches de la rangée de départ et les deux pouces sur la barre d'espace.",
@@ -88,7 +88,10 @@
   "reviewKeysHeading": "Touches de cette révision",
   "practiseLesson": "leçon {n}",
   "reviewPassed": "Révision terminée ! Bravo.",
-  "kit.get_title": "Utiliser LIT dans votre école",
   "kit.get_download": "Téléchargez LIT depuis la {link}. Chaque leçon est un zip, et le même zip fonctionne dans :",
-  "kit.get_code_link": "Le code de LIT"
+  "kit.get_code_link": "Le code de LIT",
+  "about": [
+    "LIT apprend à taper sans regarder le clavier, chaque doigt sur ses propres touches. Chaque leçon apprend quelques nouvelles touches, avec des images qui montrent où vont les doigts, puis des phrases qui n'utilisent que les touches déjà apprises.",
+    "Vous réussissez une leçon en tapant ses phrases assez vite et sans trop d'erreurs. Des révisions, toutes les quatre leçons, reprennent les touches avec le clavier caché."
+  ]
 }

@@ -10,10 +10,12 @@
   --on-color: #1d3557;     /* text that sits on a pastel colour (keys, chips): always dark */
   --sun: #f6c453;  --sun-hover: #fbd980;
   --ok: #bfe6c3;   --on-ok: #1d3557;   --bad: #e4584a;
+  --bad-text: #b03a2e;                 /* red for words and marks: 4.5:1 or more on the page and the cards */
+  --bad-fill: #b03a2e;                 /* red behind white text (a wrong key) */
   --good: #1f7a3a; --warn: #b04a2a;    /* "Lesson complete" / "Not quite yet" text colours */
   --notice-bg: #fff4d6;
   --new-border: var(--ink);            /* the thick border on keys taught in THIS lesson */
-  --key-border: #999; --locked-bg: #ececec; --locked-fg: #aaa; --locked-border: #ccc;
+  --key-border: #999; --locked-bg: #ececec; --locked-fg: #666; --locked-border: #ccc;
   --svg-key-stroke: #9aa5b1;
   /* one colour per finger (also used for the keyboards and the hands) */
   --f-lp: #f7b2ad; --f-lr: #f9d29c; --f-lm: #f6e58d; --f-li: #b8e0a2;
@@ -28,9 +30,9 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #0d1626; --paper: #17233a; --ink: #e8eef8; --muted: #a3b3ca; --field: #223250;
-  --ok: #2e6a47; --on-ok: #f2fff6; --good: #7fe0a6; --warn: #ffa98a; --notice-bg: #4a3d12;
+  --ok: #2e6a47; --on-ok: #f2fff6; --good: #7fe0a6; --warn: #ffa98a; --notice-bg: #4a3d12; --bad-text: #ff8a7a;
   --new-border: #ffffff;
-  --key-border: #6e7f9c; --locked-bg: #26354f; --locked-fg: #7c8ead; --locked-border: #34455f;
+  --key-border: #6e7f9c; --locked-bg: #26354f; --locked-fg: #a3b3ca; --locked-border: #34455f;
   --svg-key-stroke: #566a8a;
   --hand-glow: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 4px rgba(255, 255, 255, .8));
 }
@@ -42,7 +44,7 @@ body { font-family: "Trebuchet MS", Verdana, sans-serif; background: var(--bg); 
 header.eg-header { padding: .6rem 1rem; background: var(--paper); border-bottom: 3px solid var(--ink); }
 header.eg-header .eg-title { font-size: 1.3rem; }
 header.eg-header.eg-no-title { background: transparent; border-bottom: 0; }
-.load-error { color: var(--bad); font-weight: bold; }
+.load-error { color: var(--bad-text); font-weight: bold; }
 main { max-width: 52rem; margin: 0 auto; padding: 1rem; }
 section { background: var(--paper); border: 3px solid var(--ink); border-radius: 16px; padding: 1.25rem; }
 h2 { margin-top: 0; }
@@ -95,19 +97,20 @@ button:focus-visible { outline: 4px solid var(--bad); outline-offset: 2px; }
 #listName { margin: .1rem 0 .3rem; font-weight: bold; }
 #strictNote { margin: .3rem 0 .6rem; padding: .4rem .7rem; background: var(--notice-bg); border-left: 4px solid var(--sun); border-radius: 6px; font-size: .95rem; }
 .ch.ok  { background: var(--ok); color: var(--on-ok); }
-.ch.bad { background: var(--bad); color: #fff; border-bottom-color: #7a1f16; text-decoration: underline wavy; } /* not colour alone */
+.ch.bad { background: var(--bad-fill); color: #fff; border-bottom-color: #7a1f16; text-decoration: underline wavy; } /* not colour alone */
 /* the four kinds of mistake (align.js), each with its own shape so colour is not the only sign */
 .ch.bad { position: relative; }
 .ch .typed { position: absolute; right: -.25em; bottom: -.45em; min-width: 1.1em; padding: .05em .15em; font-size: .45em;
              line-height: 1.1; color: #fff; background: #7a1f16; border-radius: .35em; font-weight: bold; text-align: center;
              text-decoration: none; z-index: 1; }
-.ch.miss { color: var(--bad); outline: 2px dashed var(--bad); outline-offset: -3px; text-decoration: line-through; }
+.ch.miss { color: var(--bad-text); outline: 2px dashed var(--bad-text); outline-offset: -3px; text-decoration: line-through; }
 .ch.swap { background: #f2a33a; color: #2b1a00; border-bottom-color: #8a5200; }
 .ch.swap-first { position: relative; }
 .ch.swap-first::after { content: "\21C4"; position: absolute; left: 100%; top: -.85em; transform: translateX(-50%);
                         font-size: .55em; color: #8a5200; }
+:root[data-theme="dark"] .ch.swap-first::after { color: #f2a33a; }   /* the swap mark, on the dark typing box */
 .extra { display: inline-block; width: .5em; margin: 0 -.05em; vertical-align: top; font-size: .55em; line-height: 1;
-         color: #fff; background: var(--bad); border-radius: 3px; text-align: center; padding: .1em 0; }
+         color: #fff; background: var(--bad-fill); border-radius: 3px; text-align: center; padding: .1em 0; }
 #resultsBody .mistakes, #resultsBody .practise { margin-top: .4em; }
 .ch.cur { background: var(--sun); color: var(--on-color); border-bottom-color: var(--ink); }
 /* The note above the typing: a planned change to make (the Backspace lesson), or how to fix a mistake */
@@ -123,13 +126,13 @@ button:focus-visible { outline: 4px solid var(--bad); outline-offset: 2px; }
 :root[data-theme="dark"] .type-note::after { border-color: transparent; border-top-color: #e0a85a; }
 :root[data-theme="dark"] .ch.change { outline-color: #e0a85a; }
 /* Always occupies its line; only its visibility changes, so buttons below never jump. */
-#focusHint { color: var(--bad); font-weight: bold; margin: .4rem 0; min-height: 1.5em; visibility: hidden; }
+#focusHint { color: var(--bad-text); font-weight: bold; margin: .4rem 0; min-height: 1.5em; visibility: hidden; }
 #focusHint.show { visibility: visible; }
 .note { background: var(--ok); color: var(--on-ok); border-radius: 8px; padding: .5rem .75rem; }
 
 /* results */
 .pass { color: var(--good); } .notyet { color: var(--warn); }
-.met::before { content: "\2713  "; color: var(--good); } .unmet::before { content: "\2717  "; color: var(--bad); }
+.met::before { content: "\2713  "; color: var(--good); } .unmet::before { content: "\2717  "; color: var(--bad-text); }
 
 /* on-screen keyboard: key size shrinks on narrow screens so all rows fit */
 /* width: max-content + auto side margins = the whole keyboard is centred as one block */

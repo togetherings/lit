@@ -8,10 +8,11 @@
     "package.lesson_01": "The name of the lesson's zip, in the header and in Kolibri.",
     "board.en_01": "Scoreboard names: a lesson, and the language it was typed in.",
     "finger.lp": "Finger names in the list of new keys. They don't say \"left\" or \"right\": the column heading does.",
-    "sentenceOf": "Above the typing box. {n} is the sentence being typed, {total} how many there are."
+    "sentenceOf": "Above the typing box. {n} is the sentence being typed, {total} how many there are.",
+    "about": "The About panel (ⓘ in the header): what LIT is, in a few short paragraphs."
   },
-  "_style": "Words players see: sentence case for everything, titles and buttons too (\"Play again\", not \"Play Again\"), plain words, active voice, and the Oxford comma in English lists of three or more. Names keep their capitals: list them in _names, and edugame check won't mention them.",
-  "_names": ["Review"],
+  "_style": "Words players see: sentence case for everything, titles and buttons too (\"Play again\", not \"Play Again\"), plain words, active voice, and the Oxford comma in English lists of three or more. Names keep their capitals and have one agreed name in each language: list them in _names, in groups (the kit's docs/LANGUAGES.md, \"Names\"). Keyboard keys are the kit's: Enter, Backspace, Caps Lock ...",
+  "_names": {"Lessons": ["Review"]},
   "title": "LIT: Lessons In Typing",
   "description": "Learn to touch type, one lesson at a time.",
   "score.accuracy": "Accuracy",
@@ -199,7 +200,10 @@
   "reviewKeysHeading": "Keys in this review",
   "practiseLesson": "lesson {n}",
   "reviewPassed": "Review complete! Well done.",
-  "kit.get_title": "Use LIT in your school",
   "kit.get_download": "Download LIT from the {link}. Each lesson is its own zip, and the same zip works in:",
-  "kit.get_code_link": "LIT's code"
+  "kit.get_code_link": "LIT's code",
+  "about": [
+    "LIT teaches touch typing: typing without looking at the keys, with each finger on its own keys. Each lesson teaches a few new keys, with pictures of where the fingers go, then sentences that use only the keys taught so far.",
+    "Pass a lesson by typing its sentences fast and accurately enough. Reviews after every four lessons go over the keys again, with the keyboard hidden."
+  ]
 }

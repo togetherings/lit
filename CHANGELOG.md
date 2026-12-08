@@ -23,8 +23,8 @@ with EduGame Kit.
   against accuracy. A sentence list can now have `"fixAll": true` to make fixing every mistake required in that part
   only.
 - **Results**: a review says "Review complete!", and the button back to Page 2 says "Back" in every lesson.
-- **"Use LIT in your school"**: the menu's download link is now its own section under the lessons, like the old front
-  page: the latest release, Kolibri, Moodle and RACHEL, the standalone zip (by its file name), and LIT's code.
+- **"Download LIT"**: the menu's download link is now its own section under the lessons, like the old front
+  page: the latest release, Kolibri, Moodle, and RACHEL, the standalone zip (by its file name), and LIT's code.
   It comes from EduGame Kit 0.3.7 (`data-eg="get"`), with LIT's own wording.
 - **Gallium**: English lessons 1 to 12 and reviews #1 to #3 for the [Gallium](https://github.com/GalileoBlues/Gallium)
   layout, as their own keyboard (`en-gallium`) with its own lessons, bundle (`lit-en-gallium-...zip`) and menu on the
@@ -44,6 +44,14 @@ with EduGame Kit.
   page to settle. The keyboard picture's headings are in sentence case ("Left hand", "Right hand"), `lang/en.json`
   notes the writing style (`_style`) and names that keep their capitals (`_names`: Review), the README starts with
   links to play and download LIT, and `CLAUDE.md` has the rules for working on it.
+- **EduGame Kit 0.5.0:** the header's buttons are symbols (⌨ keys, ⓘ About, ⚙ Options), with a new About panel
+  (new `about` words in English, French, and Spanish) and a text size choice in Options. The download section is
+  called "Download LIT" (no "in your school"), from the kit's own words.
+- **Key names as people know them:** in French, the Caps Lock warning says "Verr. maj", as the drawn key does; in
+  Spanish, "Bloq Mayús" and "la tecla Retroceso" (the kit's agreed names for those keys).
+- **Colours that are easier to see:** a darker red for mistakes (behind white letters, and for red words and marks:
+  4.5:1 or more), darker letters on the keys not taught yet (they stay grey), and a lighter swap mark (⇄) in the
+  dark theme. Checked in the browser on every page of a lesson and the menu, in both themes.
 
 ## 0.25.0
 
