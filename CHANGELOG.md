@@ -44,7 +44,7 @@ with EduGame Kit.
   page to settle. The keyboard picture's headings are in sentence case ("Left hand", "Right hand"), `lang/en.json`
   notes the writing style (`_style`) and names that keep their capitals (`_names`: Review), the README starts with
   links to play and download LIT, and `CLAUDE.md` has the rules for working on it.
-- **EduGame Kit 0.5.0:** the header's buttons are symbols (⌨ keys, ⓘ About, ⚙ Options), with a new About panel
+- **EduGame Kit 0.5.1:** the header's buttons are symbols (⌨ keys, ⓘ About, ⚙ Options), with a new About panel
   (new `about` words in English, French, and Spanish) and a text size choice in Options. The download section is
   called "Download LIT" (no "in your school"), from the kit's own words.
 - **Key names as people know them:** in French, the Caps Lock warning says "Verr. maj", as the drawn key does; in
