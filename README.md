@@ -212,7 +212,7 @@ to pick at random each attempt; `0` = unused) and the `sentences`. An attempt ty
 When the pass marks are reached the SCORM 1.2 status `passed` is sent (Kolibri currently ignores `completed`). **No
 score is ever sent**: Kolibri reads a score as "percent completed" and would not finish the lesson unless accuracy
 reached 100%. Edugame Kit's helper keeps the best passed result (accuracy, then speed) for each edition's board
-(`en-01`, `fr-01` ...) in SCORM `suspend_data`, so it follows the learner across devices, and the Edugame Hub plugin
+(`en-01`, `fr-01` ...) in SCORM `suspend_data`, so it follows the learner across devices, and Edugame Hub
 shows scoreboards from it.
 
 ## Testing
